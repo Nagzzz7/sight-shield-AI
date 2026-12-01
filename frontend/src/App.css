@@ -1,0 +1,6 @@
+/* App.css — Minimal overrides for RetiScan AI */
+/* All design tokens are in index.css. This file only holds app-level resets. */
+
+#root {
+  min-height: 100vh;
+}
